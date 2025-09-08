@@ -1,10 +1,10 @@
-import {useSelector} from "react-redux";
+import {useAppSelector} from "../app/hooks";
 
 const Weather = () => {
-    const weather = useSelector(state => state.weather);
+    const weather = useAppSelector(state => state.weather);
 
     return (
-        <div className={'infoWeath'}>
+        <div className={'infoWeather'}>
             <p>Location: {weather.city}</p>
             <p>Temp: {weather.temp}</p>
             <p>Pressure: {weather.pressure}</p>
